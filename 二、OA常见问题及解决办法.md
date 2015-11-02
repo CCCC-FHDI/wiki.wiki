@@ -8,8 +8,8 @@
 
 ---将“默认级别”调至最低
 ```
-               图1
-
+如下图：
+![图1](https://github.com/CCCC-FHDI/wiki/blob/master/img/pic1.jpg)
 
 - **3) 设置兼容性视图(IE9 及以上才需要)**
 ```
