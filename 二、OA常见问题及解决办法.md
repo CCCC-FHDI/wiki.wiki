@@ -2,7 +2,7 @@
 - **1) 确保使用 IE 浏览器登陆系统**
 - **2) 添加可信站点、设置可信站点区域的安全级别**
 ```
-工具 –---》 Internet 选项 ---》 安全 ---》 可信站点 ---》 站点(见图 1) 
+工具 –---》 Internet 选项 ---》 安全 ---》 可信站点 ---》 站点(见下图) 
 
 ---将 http://10.22.51.9 添加到可信站点区域 
 
@@ -10,6 +10,8 @@
 ```
 如下图：
 ![图1](https://github.com/CCCC-FHDI/wiki/blob/master/img/pic1.jpg)
+
+![图4](https://github.com/CCCC-FHDI/wiki/blob/master/img/pic4.gif)
 
 - **3) 设置兼容性视图(IE9 及以上需要)**
 ```
